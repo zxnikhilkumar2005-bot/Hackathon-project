@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.bg-auth-pattern {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(13, 148, 136, 0.3), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(2, 132, 199, 0.25), transparent 45%),
+    linear-gradient(120deg, #ecfeff 0%, #f8fafc 45%, #e0f2fe 100%);
+}
+
+.dark .bg-auth-pattern {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(20, 184, 166, 0.25), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(14, 116, 144, 0.22), transparent 45%),
+    linear-gradient(120deg, #0f172a 0%, #0b1120 45%, #082f49 100%);
+}
+
+.bg-dashboard-pattern {
+  min-height: calc(100vh - 68px);
+  background:
+    linear-gradient(135deg, rgba(236, 253, 245, 0.85), rgba(240, 249, 255, 0.85)),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(15, 118, 110, 0.06),
+      rgba(15, 118, 110, 0.06) 12px,
+      transparent 12px,
+      transparent 24px
+    );
+}
+
+.dark .bg-dashboard-pattern {
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(2, 6, 23, 0.9)),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(20, 184, 166, 0.05),
+      rgba(20, 184, 166, 0.05) 12px,
+      transparent 12px,
+      transparent 24px
+    );
+}
